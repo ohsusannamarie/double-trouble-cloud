@@ -1,0 +1,11 @@
+{
+  "name": "double-trouble-cloud",
+  "version": "0.1.0",
+  "description": "Self-hosted Sonos remote volume and mute synchronization",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test"},
+  "dependencies": {"@vercel/blob": "^3.0.1", "@vercel/functions": "^3.0.0"},
+  "license": "MIT"
+}
